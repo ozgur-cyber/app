@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kristal Krallığı Idle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hero-card" aria-labelledby="game-title">
+        <div>
+          <p class="eyebrow">Tarayıcıda oynanan mobil tarz idle oyun</p>
+          <h1 id="game-title">Kristal Krallığı</h1>
+          <p class="subtitle">
+            Tıkla, işçileri geliştir, pasif gelirini büyüt ve çevrimdışıyken bile kristal topla.
+          </p>
+        </div>
+        <div class="stat-grid" aria-label="Oyun istatistikleri">
+          <article>
+            <span>Kristal</span>
+            <strong id="crystal-count">0</strong>
+          </article>
+          <article>
+            <span>Saniye başı</span>
+            <strong id="per-second">0/sn</strong>
+          </article>
+          <article>
+            <span>Tıklama gücü</span>
+            <strong id="click-power">1</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="play-area">
+        <div class="click-panel">
+          <button id="mine-button" class="mine-button" type="button" aria-label="Kristal çıkar">
+            <span class="crystal">◆</span>
+            <span>Kaz!</span>
+          </button>
+          <p id="floating-text" class="floating-text" aria-live="polite"></p>
+          <div class="progress-wrap">
+            <div class="progress-label">
+              <span>Prestij enerjisi</span>
+              <span id="prestige-percent">0%</span>
+            </div>
+            <div class="progress-bar" aria-hidden="true"><span id="prestige-bar"></span></div>
+          </div>
+          <button id="prestige-button" class="prestige-button" type="button" disabled>
+            Prestij yap (+%25 kalıcı üretim)
+          </button>
+        </div>
+
+        <div class="shop-panel">
+          <div class="panel-heading">
+            <h2>Yükseltmeler</h2>
+            <button id="reset-button" class="ghost-button" type="button">Sıfırla</button>
+          </div>
+          <div id="upgrades" class="upgrades" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
